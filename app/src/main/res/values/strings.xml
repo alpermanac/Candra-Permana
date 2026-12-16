@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Daarut Tazkia</string>
+    <string name="mosque_full_name">Masjid Daarut Tazkia</string>
+    <string name="mosque_tagline">Pusat Ibadah, Dakwah &amp; Pemberdayaan Umat</string>
+    <string name="nav_jadwal">Jadwal</string>
+    <string name="nav_pengumuman">Pengumuman</string>
+    <string name="nav_ibadah">Kiblat &amp; Dzikir</string>
+    <string name="nav_info">Masjid</string>
+    <string name="cd_mosque_hero">Ilustrasi arsitektur Masjid Daarut Tazkia</string>
+    <string name="cd_qibla_compass">Kompas penunjuk arah kiblat</string>
+    <string name="cd_share_announcement">Bagikan pengumuman</string>
+    <string name="cd_copy_account">Salin nomor rekening</string>
+    <string name="cd_detect_location">Deteksi lokasi saat ini</string>
+    <string name="cd_settings">Pengaturan jadwal sholat</string>
+</resources>

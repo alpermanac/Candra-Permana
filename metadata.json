@@ -1,0 +1,6 @@
+{
+  "name": "Daarut Tazkia",
+  "description": "Aplikasi resmi Masjid Daarut Tazkia untuk jadwal sholat akurat, pengumuman dan kajian masjid, arah kiblat, tasbih digital, serta informasi infaq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

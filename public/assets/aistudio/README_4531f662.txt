@@ -1,0 +1,7 @@
+APLIKASI ANDROID MASJID DAARUT TAZKIA
+1. Buka Android Studio (Koala atau lebih baru) > File > Open > pilih folder ini.
+2. Tunggu Gradle sync selesai (perlu internet saat pertama kali).
+3. Colok HP Android (aktifkan USB debugging) atau pakai emulator, lalu tekan Run.
+4. Untuk APK: Build > Build APK(s). Hasil: app/build/outputs/apk/debug/
+Isi aplikasi ada di app/src/main/assets/index.html (jadwal sholat + pengumuman).
+Minimal Android 8.0 (API 26).
